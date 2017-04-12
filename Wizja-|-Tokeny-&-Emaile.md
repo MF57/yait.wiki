@@ -1,20 +1,25 @@
 ## Funkcjonalności
 
-Komponent odpowiedzialny jest za komunikację z użytkownikiem systemu przy pomocy wiadomości email. Maile wysyłane będą w celu poinformowania użytkownika o przyznaniu punktów możliwych do rozdysponowania na konkretne problemy zgłoszone w YAIT. 
+### Maile
+* Komponent odpowiedzialny jest za komunikację z użytkownikiem systemu przy pomocy wiadomości email. 
+* Maile wysyłane będą w celu poinformowania użytkownika o przyznaniu punktów możliwych do rozdysponowania na konkretne problemy zgłoszone w YAIT. 
+* Dostarczany jest również interfejs umożliwiający rozsyłanie maili do podanych użytkowników i o wskazanej treści umieszczanej później w domyślnym szablonie.
 
-Dla określonego zbioru użytkowników i parametrów tworzone są zestawy tokenów. Każdy token przypisany jest do konkretnego użytkownika i powiązana jest z nim:
-* informacja o dacie ważności
+### Tokeny
+Dla określonego adresów email i parametrów tworzone są zestawy tokenów. W systemie zapisujemy dla każdego tokenu: 
+* ID tokenu
+* ilość wykorzystanych punktów (konieczne)
+* informację o dacie ważności
 * ilość punktów możliwych do rozdysponowania na podstawie tokenu
-* ilość wykorzystanych punktów. 
 
-Dla tokenu generowany jest URL przy pomocy którego użytkownik jest autoryzowany w systemie. Tokeny nie są związane bezpośrednio z kontem użytkownika dlatego mogą być przekazywane innym osobom do wykorzystania. 
+Dla każdego tokenu tworzony jest link URL, który następnie wysyłany jest do określonego użytkownika. Tworzenie URLa będzie zrealizowanie przez stworzenie skrótu z jego ID (HMAC lub JWT). 
+W systemie nie zapisujemy powiązania pomiędzy użytkownikiem a tokenem. URL może być wykorzystany do autoryzacji anonimowego użytkownika. W założeniu linki mogą być przesyłane przez użytkownika dowolnej innej osobie.
 
-Dostarczany jest również interfejs umożliwiający rozsyłanie maili do podanych użytkowników i o wskazanej treści umieszczanej później w domyślnym szablonie.
+Ilość punktów przyznanych danego issue będzie zapisywane jako liczba.
 
 ## Powiązane komponenty
-* Komponent wykorzystuje komponent obsługi użytkowników (i LDAP), z którego dla użytkowników pobierane są ich adresy email i przez który przeprowadza jest autoryzacja.
-* Dostarcza funkcjonalności dla komponentu backendowego.
-* Aby zapisywać tokeny potrzebne będzie powiązanie z komponentem obsługującym bazę danych.
+* Dostarcza funkcjonalności dla _komponentu backendowego_.
+* Aby zapisywać tokeny potrzebne będzie powiązanie z _komponentem obsługującym bazę danych_ (ten sam co backend?).
 
 ## Wykorzystywana technologia
 Java 
