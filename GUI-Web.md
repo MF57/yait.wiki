@@ -40,4 +40,6 @@ Do każdej opcji pole na date ważności i ilość punktów dla tokena.
 
 Po kliknięciu w konkretny issue albo w admin panel otwierany jest modal. Pod modalem dalej lista issue, w tle.
 
-
+## Pomysły na wersje 2.0
+* Downvote issue! Wykorzystywanie punktów tokena na ujemne punkty głosów.
+* Wyszukiwanie
