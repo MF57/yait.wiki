@@ -46,5 +46,5 @@ Przebieg dodatkowego przypadku użycia - wysłanie maili do grupy użytkowników
 
 ## Technologie
 
-* Wysyłanie maili – Spring (http://docs.spring.io/spring/docs/4.3.8.RELEASE/spring-framework-reference/htmlsingle/#mail) on JavaMail (https://java.net/projects/javamail/pages/Home)
+* Wysyłanie maili – Spring (http://docs.spring.io/spring/docs/4.3.8.RELEASE/spring-framework-reference/htmlsingle/#mail) on JavaMail (https://java.net/projects/javamail/pages/Home) + SMTP server (gmail?, linux sendmail?)
 * Tokeny (JWT) – jedna z https://github.com/jwtk/jjwt, https://github.com/auth0/java-jwt lub https://bitbucket.org/b_c/jose4j
