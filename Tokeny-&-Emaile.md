@@ -35,7 +35,7 @@ Przypadki użycia:
 Przebieg głównego przypadku użycia - wysłanie tokenów do użytkowników:
 1. Wywołanie funkcji (przez komponent zewnętrzny/użytkownika/etc.) pozwalającej na przydzielenie danej grupie użytkowników tokenów - możliwości zagłosowania. Funkcja dostaje listę adresów email.
 2. Generowanie tokenów dla podanych adresów - przy użyciu JWT.
-3. Generowanie URLi dla tokenów. Dla każdego osobny URL.
+3. Generowanie URL dla tokenów. Dla każdego osobny URL. (Musi być zgodny z URLami obsługiwanymi przez backend)
 4. Stworzenie treści maili, wraz z załączonym URLem.
 5. Wysłanie maili (Spring Mail)
 
@@ -47,4 +47,7 @@ Przebieg dodatkowego przypadku użycia - wysłanie maili do grupy użytkowników
 ## Technologie
 
 * Wysyłanie maili – Spring (http://docs.spring.io/spring/docs/4.3.8.RELEASE/spring-framework-reference/htmlsingle/#mail) on JavaMail (https://java.net/projects/javamail/pages/Home) + SMTP server (gmail?, linux sendmail?)
+* Templaty dla maili – Apache Velocity (http://velocity.apache.org/) 
+* Jako osobny proces (również przez Gradle) mailer korzystający z kolejki zadań (Redis (https://spring.io/guides/gs/messaging-redis/)/ RabbitMQ (https://spring.io/guides/gs/messaging-rabbitmq/))
+* Zewnętrzny serwer SMTP (testowo może być GMail, ostatecznie skontaktujemy się z administratorami IISG, aby uzyskać dostęp do jakiegoś uczelnianego serwera – interfejs jest stały)  
 * Tokeny (JWT) – jedna z https://github.com/jwtk/jjwt, https://github.com/auth0/java-jwt lub https://bitbucket.org/b_c/jose4j
