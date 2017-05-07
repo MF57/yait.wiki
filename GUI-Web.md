@@ -40,6 +40,27 @@ Do każdej opcji pole na date ważności i ilość punktów dla tokena.
 
 Po kliknięciu w konkretny issue albo w admin panel otwierany jest modal. Pod modalem dalej lista issue, w tle.
 
+## USER STORIES
+* Jako użytkownik chcę się zalogować używając LDAPowych danych.
+* Jako zalogowany użytkownik chcę wyświetlić wszystkie aktywne wątki.
+* Jako zalogowany użytkownik chcę wyświetlić dyskusję wybranego wątku.
+* Jako zalogowany użytkownik chcę móc skomentować wątek.
+* Jako zalogowany użytkownik chcę móc założyć nowy wątek.
+
+***
+
+* Jako posiadacz tokenu chcę wyświetlić wszystkie aktywne wątki.
+* Jako posiadacz tokenu chcę wyświetlić dyskusję wybranego wątku.
+* Jako posiadacz tokenu chcę móc głosować na wybrany wątek.
+* Jako posiadacz tokenu chcę widzieć ilość pozostałych do głosowania punktów powiązanych z aktywnym tokenem.
+
+***
+
+* Jako użytkownik chcę się zalogować jako administrator używając LDAPowych danych.
+* Jako administrator chcę wyświetlić wszystkie aktywne wątki.
+* Jako administrator chcę móc zmieniać stan wątku.
+* Jako administrator chcę móc rozpocząć głosowanie - wygenerować tokeny (input tekstowy na adresy email oraz checkboxy na predefiniowane grupy.
+
 ## Pomysły na wersje 2.0
 * Downvote issue! Wykorzystywanie punktów tokena na ujemne punkty głosów.
 * Wyszukiwanie
