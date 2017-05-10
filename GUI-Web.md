@@ -9,7 +9,7 @@
 * Komentarz do statusu?
 * Data utworzenia
 2. Konkretny thread
-* Nawza
+* Nazwa
 * Opis
 * Autor
 * Liczba glosow
@@ -69,7 +69,9 @@ Po kliknięciu w konkretny issue albo w admin panel otwierany jest modal. Pod mo
 2. /token
 * liczba pozostałych punktów
 * generowanie i wysyłanie tokenów(z listy adresów email lub z listy grup użytkowników)
-3. login
+3. /user
+* imię, nazwisko, grupa
+4. logowanie
 
 
 ## Pomysły na wersje 2.0
