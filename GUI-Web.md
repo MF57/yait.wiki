@@ -62,14 +62,14 @@ Po kliknięciu w konkretny issue albo w admin panel otwierany jest modal. Pod mo
 * Jako administrator chcę móc rozpocząć głosowanie - wygenerować tokeny (input tekstowy na adresy email oraz checkboxy na predefiniowane grupy.
 
 ## Endpointy, które są nam potrzebne:
-* /thread
-** CRUD(+ filtrowanie po statusie)
-** /comment (CRUD)
-** /upvote
-* /token
-** liczba pozostałych punktów
-** generowanie i wysyłanie tokenów(z listy adresów email lub z listy grup użytkowników)
-* login
+1. /thread
+* CRUD(+ filtrowanie po statusie)
+* /comment (CRUD)
+* /upvote
+2. /token
+* liczba pozostałych punktów
+* generowanie i wysyłanie tokenów(z listy adresów email lub z listy grup użytkowników)
+3. login
 
 
 ## Pomysły na wersje 2.0
